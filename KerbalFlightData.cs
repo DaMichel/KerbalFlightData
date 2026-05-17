@@ -1101,7 +1101,7 @@ public class KFDGuiController
         if (isIVA)
         {
             fontSize = Mathf.RoundToInt(baseFontSizeIVA * uiScale);
-            var x = Screen.width / uiScale * 0.5f;
+            var x = Screen.width / uiScale * (0.5f + topAnchorOffsetX * 0.5f);
             screenAnchorLeft  = x - baseFontSizeIVA;
             screenAnchorRight = x + baseFontSizeIVA;
             screenAnchorVertical = Screen.height / uiScale - 10f;
